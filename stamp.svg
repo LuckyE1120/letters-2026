@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 98">
+ <defs>
+ <linearGradient id="a" x2="0" y2="1"><stop stop-color="#54a5bc"/><stop offset=".75" stop-color="#b2d6d5"/><stop offset="1" stop-color="#ffe9ba"/></linearGradient>
+ <pattern id="hatch" width="2.1" height="1.6" patternUnits="userSpaceOnUse"><path d="M0 0h3" stroke="#2f385b" stroke-opacity=".2" stroke-width=".6"/></pattern>
+ <mask id="edge"><rect width="80" height="98" fill="white"/><path d="M0 0H80V98H0Z" stroke="black" stroke-linecap="round" stroke-dasharray=".1 5.82" stroke-width="4.1" fill="none"/></mask>
+ </defs>
+ <g mask="url(#edge)">
+ <rect width="80" height="98" fill="#fffbed"/><path fill="url(#a)" d="M6 6h68v86H6Z"/>
+ <circle cx="53" cy="32" r="13" fill="#eb7546"/>
+ <path d="M6 45q8-5 14-4c11-8 17 1 21 0l12 1 21-3v4L6 48Zm43-11 25-4v4ZM6 31l17 3H6Z" fill="#fff1d0"/>
+ <path d="M6 64v-8h8v-6h2v-9h2v9h3v5h10v-7h6v8h8V42h4v7h4v6h6V42h6v12h9v12" fill="#367b91"/>
+ <path d="M6 66v-5h3v-4h4v3h7v-5h4v6h8v-3h9v-7h5v8h4V48h4v9h5V46l4-5 3-16 2 32h6v9Z" fill="#215272"/>
+ <g stroke="#14496a" stroke-width="1.8"><path d="m21 65 7-18v-16l2-17 2 17v16l7 18m-9-31v31M25 56h10"/><path stroke-width=".8" d="M30 9v28"/></g>
+ <g fill="#dc5741" stroke="#922f2f" stroke-width=".7"><circle cx="30" cy="47" r="6"/><circle cx="30" cy="29" r="3.9"/><circle cx="30" cy="19" r="1.4"/></g>
+ <path d="M23 47h14m-12-2h10m-9-16h8" stroke="#ffdfab" stroke-width=".8"/>
+ <path fill="#579db2" d="M6 66h68v26H6Z"/><path fill="#286b85" d="M6 70h42l-28 2H6Zm68-3-24 2h24ZM6 75l37 2-37 2zm0 8 68-6v15H6Z"/>
+ <path stroke="#ffe3b7" stroke-width="1.2" d="M6 67h23m4 1h18m-9 3h22M7 74h9m11 0h19m4 2h14"/>
+ <text x="10" y="24" font-size="15" font-weight="bold" font-family="Georgia,serif" fill="#fffadf">80</text>
+ <text x="69" y="88" text-anchor="end" font-size="7.2" fill="#fffce6" letter-spacing="1" font-family="Georgia,serif">SHANGHAI</text>
+ <rect x="6" y="6" width="68" height="86" fill="url(#hatch)" stroke="#366a7c" stroke-width=".6"/>
+ </g></svg>
