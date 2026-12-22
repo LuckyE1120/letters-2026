@@ -26,7 +26,7 @@
 
   };
   notice.querySelector('.close').onclick=()=>notice.close();
-  notice.onclose=()=>{link.value=''};
+  notice.onclose=()=>{link.value='';hasError=false};
   notice.querySelector('form').onsubmit=async event=>{
     event.preventDefault();
     const pasted=link.value.trim();
