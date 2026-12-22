@@ -69,7 +69,11 @@ function render(item){
   body.trim().split(/\n\s*\n/).forEach(text=>{
     if(['***','---'].includes(text.trim())) {prose.append(element('hr'));return}
     const p=element('p');
-    text.split('**').forEach((part,j)=>p.append(j%2?element('strong',part):document.createTextNode(part)));
+    for(const part of text.split(/(\*\*[^*]+\*\*|\*[^*]+\*)/g)){
+      if(part.startsWith('**')&&part.endsWith('**')&&part.length>4)p.append(element('strong',part.slice(2,-2)));
+      else if(part.startsWith('*')&&part.endsWith('*')&&part.length>2)p.append(element('em',part.slice(1,-1)));
+      else p.append(document.createTextNode(part));
+    }
     prose.append(p);
   });
   };
@@ -82,6 +86,8 @@ function render(item){
   el('#postscript').textContent=item.ps||'';
   el('#closing').textContent=item.closing||'';
   el('#signature').textContent=item.sign||item.sender;
+  el('#signature').classList.toggle('personal',!!item.dated);
+  if(item.dated)el('article footer time').textContent=item.dated;
 }
 function fraction(){
   const length=paper.scrollHeight-paper.clientHeight;

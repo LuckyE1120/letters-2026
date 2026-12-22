@@ -148,6 +148,11 @@ article footer{margin-top:3em;text-align:right;display:flex;flex-direction:colum
 #gate button[type=submit]{background:#204b69;color:white;border-radius:25px;height:46px;margin-top:20px;width:100%;letter-spacing:.12em}
 #gate .note{font-size:.83rem;color:#566877;line-height:1.65;margin:16px 0 0}
 :root{--postal-tone:0deg}
+.envelope[data-tone="4"] .stationery{background:#f4f0ff}
+.envelope[data-tone="4"] .border{filter:hue-rotate(64deg) saturate(.84)}
+[data-tone="4"]{--postal-tone:63deg}
+#signature.personal{font:500 1em/1.8 var(--serif);text-wrap:balance}
+#prose em{font-family:Georgia,var(--serif)}
 .envelope[data-tone="1"] .stationery{background:#f7ead3}
 .envelope[data-tone="2"] .stationery{background:#ffece5}
 .envelope[data-tone="3"] .stationery{background:#ebf4ec}
